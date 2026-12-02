@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 2 163 54" role="img" aria-label="PA">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbe9b4"/>
+      <stop offset=".5" stop-color="#e0b25a"/>
+      <stop offset="1" stop-color="#a8732a"/>
+    </linearGradient>
+    <!-- three swept feathers, curving upward at the tips -->
+    <g id="wing">
+      <path d="M47 14v6.5H23C12 20.5 5 13 2 3c6 7.5 12 11 22 11z"/>
+      <path d="M47 25.5V32H29c-9 0-15-6-18-14 5 5 10 7.5 19 7.5z"/>
+      <path d="M47 37v6.5H35c-8 0-13-5-16-12 4 3.5 8 5.5 16 5.5z"/>
+    </g>
+  </defs>
+  <g fill="url(#g)">
+    <use href="#wing"/>
+    <use href="#wing" transform="translate(163 0) scale(-1 1)"/>
+    <!-- P with Cinzel-style serifs -->
+    <path fill-rule="evenodd" d="M50 12h18a12 12 0 0 1 0 24h-8v15h3v3H49v-3h3V15h-2zm10 7v10h8a5 5 0 0 0 0-10z"/>
+    <!-- A with pointed apex and foot serifs -->
+    <path fill-rule="evenodd" d="M91 12h6l12.2 39H112v3H99v-3h2.4L99 43H88l-2.4 8H88v3H76v-3h2.8zm3 11.5L89.6 38h8.8z"/>
+  </g>
+</svg>
